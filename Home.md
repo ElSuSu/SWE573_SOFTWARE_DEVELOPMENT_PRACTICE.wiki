@@ -8,3 +8,4 @@ Welcome to the SWE573_SOFTWARE_DEVELOPMENT_PRACTICE wiki!
 -[[User Stories]]
 -[[Data Model Design]]
 -[[Project Milestones]]
+-[[UI Mockups]]
