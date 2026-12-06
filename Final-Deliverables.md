@@ -1,17 +1,12 @@
-IndigenousCraft · SWE573 Software Development Practice · Elif Sude Susam
+IndigenousCraft is a cultural crafts portal developed for Boğaziçi University’s SWE573 Software Development Practice course. It documents craft objects, their materials and techniques, cultural context, and separately described parts.
 
-## Evaluate the release
+## Start here
 
-- [v0.9 code freeze pre-release](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/releases/tag/v0.9)
-- [Live application](https://indigenouscraft-swe573.onrender.com/) · [Swagger API documentation](https://indigenouscraft-swe573.onrender.com/docs)
+- [Final Deliverables](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/wiki/Final-Deliverables) — submission documents, user guide, API scenarios and test evidence
+- [Live application](https://indigenouscraft-swe573.onrender.com/) · [API documentation](https://indigenouscraft-swe573.onrender.com/docs) · [v0.9 pre-release](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/releases/tag/v0.9)
 
-## Submission documents
+## Project records
 
-- [Deliverables index](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/deliverables/README.md)
-- [User manual](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/deliverables/user-manual.md) · [API scenarios](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/deliverables/api-scenarios.md)
-- [MVP Milestone Review](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/reports/m2_susam.md#milestone-review)
-- [Requirements](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/requirements.md) · [Traceability](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/traceability-matrix.md)
-- [Architecture](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/architecture.md) · [Data model](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/data-model.md)
-- [Verification evidence](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/verification-evidence.md) · [AI usage](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/AI_USAGE.md)
-
-Evaluator login details are provided privately in Moodle. The final report PDF and demo video are tracked in the deliverables index.
+- [Requirements](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/requirements.md) · [Architecture](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/architecture.md) · [Data model](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/blob/v0.9/docs/data-model.md)
+- [Milestones](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/milestones) · [Open issues](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/issues?q=is%3Aissue%20is%3Aopen)
+- [Early design: Project Vision](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/wiki/Project-Vision) · [UI Mockups](https://github.com/ElSuSu/SWE573_SOFTWARE_DEVELOPMENT_PRACTICE/wiki/UI-Mockups)
